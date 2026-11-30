@@ -1,0 +1,9 @@
+# Vercel CLI 업로드 제외 (자격증명·로컬 전용 파일)
+.env
+.env.*
+!.env.example
+.mcp.json
+.cursor/
+.claude/
+tmp/
+output/
