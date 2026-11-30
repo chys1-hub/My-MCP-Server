@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "my-mcp-server": {
+            "type": "http",
+            "url": "http://localhost:3000/mcp",
+            "headers": {
+                "x-cf-account-id": "YOUR_CLOUDFLARE_ACCOUNT_ID",
+                "x-cf-api-token": "YOUR_CLOUDFLARE_API_TOKEN"
+            }
+        }
+    }
+}
