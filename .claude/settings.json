@@ -1,0 +1,14 @@
+{
+  "enabledMcpjsonServers": ["typescript-mcp-server"],
+  "permissions": {
+    "deny": [
+      "Artifact",
+      "ArtifactComments",
+      "ArtifactData",
+      "DesignSync",
+      "SendToProject",
+      "SendToProjectContext",
+      "mcp__claude_ai_Claude_Docs"
+    ]
+  }
+}
